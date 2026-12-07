@@ -1,6 +1,6 @@
 # Hi, I'm Ananya Goyal
 
-CS graduate from VIT Chennai (2025), focused on Python, machine learning and backend development.
+Computer Science graduate from VIT Chennai , focused on Python, machine learning and backend development.
 
 ## What I'm working on
 - Building DSA and SQL skills daily
